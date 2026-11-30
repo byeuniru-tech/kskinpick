@@ -1,3 +1,4 @@
+import { excelVInKorea } from "./excel-v-in-korea";
 import { skinBotoxInKorea } from "./skin-botox-in-korea";
 import { oligioInKorea } from "./oligio-in-korea";
 import { sylfirmXInKorea } from "./sylfirm-x-in-korea";
@@ -33,6 +34,7 @@ import { koreanSkinClinicForForeignersGuide } from "./korean-skin-clinic-for-for
 export type { BlogCategory, BlogPost } from "./types";
 
 export const blogPosts = [
+  excelVInKorea,
   skinBotoxInKorea,
   oligioInKorea,
   sylfirmXInKorea,
