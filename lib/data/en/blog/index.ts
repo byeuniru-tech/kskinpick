@@ -1,3 +1,4 @@
+import { exosomeTreatmentInKorea } from "./exosome-treatment-in-korea";
 import { inmodeInKorea } from "./inmode-in-korea";
 import { excelVInKorea } from "./excel-v-in-korea";
 import { skinBotoxInKorea } from "./skin-botox-in-korea";
@@ -35,6 +36,7 @@ import { koreanSkinClinicForForeignersGuide } from "./korean-skin-clinic-for-for
 export type { BlogCategory, BlogPost } from "./types";
 
 export const blogPosts = [
+  exosomeTreatmentInKorea,
   inmodeInKorea,
   excelVInKorea,
   skinBotoxInKorea,
