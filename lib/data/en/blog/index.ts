@@ -1,3 +1,4 @@
+import { chanelInjectionInKorea } from "./chanel-injection-in-korea";
 import { thermageVsUltherapyInKorea } from "./thermage-vs-ultherapy-in-korea";
 import { lipFillerInKorea } from "./lip-filler-in-korea";
 import { exosomeTreatmentInKorea } from "./exosome-treatment-in-korea";
@@ -38,6 +39,7 @@ import { koreanSkinClinicForForeignersGuide } from "./korean-skin-clinic-for-for
 export type { BlogCategory, BlogPost } from "./types";
 
 export const blogPosts = [
+  chanelInjectionInKorea,
   thermageVsUltherapyInKorea,
   lipFillerInKorea,
   exosomeTreatmentInKorea,
