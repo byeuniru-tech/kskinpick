@@ -1,3 +1,4 @@
+import { lenisnaInKorea } from "./lenisna-in-korea";
 import { picoFractionalInKorea } from "./pico-fractional-in-korea";
 import { chanelInjectionInKorea } from "./chanel-injection-in-korea";
 import { thermageVsUltherapyInKorea } from "./thermage-vs-ultherapy-in-korea";
@@ -40,6 +41,7 @@ import { koreanSkinClinicForForeignersGuide } from "./korean-skin-clinic-for-for
 export type { BlogCategory, BlogPost } from "./types";
 
 export const blogPosts = [
+  lenisnaInKorea,
   picoFractionalInKorea,
   chanelInjectionInKorea,
   thermageVsUltherapyInKorea,
