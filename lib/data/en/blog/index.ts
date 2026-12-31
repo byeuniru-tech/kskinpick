@@ -1,3 +1,4 @@
+import { chinFillerInKorea } from "./chin-filler-in-korea";
 import { iplInKorea } from "./ipl-in-korea";
 import { lenisnaInKorea } from "./lenisna-in-korea";
 import { picoFractionalInKorea } from "./pico-fractional-in-korea";
@@ -42,6 +43,7 @@ import { koreanSkinClinicForForeignersGuide } from "./korean-skin-clinic-for-for
 export type { BlogCategory, BlogPost } from "./types";
 
 export const blogPosts = [
+  chinFillerInKorea,
   iplInKorea,
   lenisnaInKorea,
   picoFractionalInKorea,
